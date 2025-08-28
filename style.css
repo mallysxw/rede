@@ -1,0 +1,128 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #e0c3fc, #cba6f7, #d9b3ff); 
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+img {
+    display: block;      
+    margin: 0 auto;      
+    width: 400px;        
+    height: auto;       
+}
+
+
+
+
+header {
+  background-color: #a065f0;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom: 5px solid #7f3fbf; 
+  background-image: url('https://cdn-icons-png.flaticon.com/512/1161/1161547.png');
+  background-repeat: no-repeat;
+  background-position: right 20px top 10px;
+  background-size: 80px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  background-color: #e0c3fc; /* roxo claro */
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+h2 {
+  color: #a065f0; /* destaque roxo */
+  border-bottom: 2px solid #cba6f7;
+  padding-bottom: 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h2 i {
+  color: #7f3fbf; /* ícone em roxo mais escuro */
+}
+
+p {
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+footer {
+  text-align: center;
+  background-color: #a065f0;
+  color: white;
+  padding: 25px 10px;
+  margin-top: 40px;
+  background-image: url('https://cdn-icons-png.flaticon.com/512/1161/1161570.png');
+  background-repeat: no-repeat;
+  background-position: left 20px center;
+  background-size: 60px;
+}
+
+.rede-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.rede-box {
+  flex: 1 1 200px;
+  background-color: #d9b3ff; 
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.rede-box:hover {
+  transform: translateY(-5px);
+}
+
+.rede-box i {
+  margin-bottom: 10px;
+  color: #7f3fbf; 
+}
+
+.rede-box h3 {
+  margin: 10px 0;
+  color: #a065f0; 
+}
+
+.rede-box p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+
+.rede-box.lan {
+  background-color: #e0c3fc;
+}
+
+.rede-box.wan {
+  background-color: #d5b3ff;
+}
+
+.rede-box.man {
+  background-color: #caa6ff;
+}
+
+.rede-box.pan {
+  background-color: #be99ff;
+}
